@@ -1,6 +1,6 @@
 {
-  "versionCode": 9,
-  "versionName": "3.0",
+  "versionCode": 10,
+  "versionName": "3.1",
   "apk": "https://raw.githubusercontent.com/Kobi710/potrim-download/main/Potrim-VeMamshichim.apk",
-  "notes": "מבחן לדוגמה במתמטיקה – מחצית א', עם ציון ומעבר על הטעויות."
+  "notes": "אפשר להוסיף הורה שני להתקשרות, עם שם לכל הורה."
 }

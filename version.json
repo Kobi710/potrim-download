@@ -1,6 +1,6 @@
 {
-  "versionCode": 11,
-  "versionName": "3.2",
+  "versionCode": 12,
+  "versionName": "3.3",
   "apk": "https://raw.githubusercontent.com/Kobi710/potrim-download/main/Potrim-VeMamshichim.apk",
-  "notes": "חדש: מבחן לדוגמה במדע – סלעים וקרקעות, עם הסבר על החומר."
+  "notes": "חדש: אפשר לעשות הפסקה במבחן. התשובות נשמרות, וממשיכים מאותו מקום."
 }
